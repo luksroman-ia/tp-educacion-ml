@@ -1,0 +1,61 @@
+zona,provincia,region,tipo_unidad,pobreza_infantil_pct,hogares_nbi_pct,barrios_renabap,abandono_secundaria_pct,sobreedad_secundaria_pct,bajo_desempeno_aprender_pct,escuelas_sin_conectividad_pct,prioridad_alta
+San Miguel de Tucumán,Tucumán,NOA,Aglomerado/Depto,52.6,12.8,75,8.1,22.3,47.0,37.3,1
+Cruz Alta,Tucumán,NOA,Departamento,55.1,14.4,42,8.6,23.7,52.4,45.4,1
+San Salvador de Jujuy,Jujuy,NOA,Aglomerado/Depto,48.0,12.2,58,7.6,20.2,45.2,34.5,1
+San Ramón de la Nueva Orán,Salta,NOA,Departamento,58.9,16.0,38,9.2,25.3,56.6,51.9,1
+Capital (Salta),Salta,NOA,Aglomerado/Depto,46.8,11.4,85,7.5,20.1,44.2,32.2,1
+Santiago del Estero Capital,Santiago del Estero,NOA,Aglomerado/Depto,46.1,13.4,62,7.2,20.2,46.3,40.6,1
+Banda,Santiago del Estero,NOA,Departamento,50.0,14.0,48,8.0,22.3,49.4,44.3,1
+Catamarca Capital,Catamarca,NOA,Aglomerado/Depto,43.7,10.8,32,6.8,19.1,41.4,34.1,0
+La Rioja Capital,La Rioja,NOA,Aglomerado/Depto,43.8,10.5,30,6.7,18.7,39.8,32.8,0
+Ledesma,Jujuy,NOA,Departamento,52.8,14.9,25,8.4,23.9,50.6,48.5,1
+Gran Resistencia,Chaco,NEA,Aglomerado/Depto,53.5,14.7,145,8.4,24.3,53.4,41.4,1
+Comandante Fernández,Chaco,NEA,Departamento,56.4,15.4,35,9.0,24.9,54.4,49.4,1
+Formosa Capital,Formosa,NEA,Aglomerado/Depto,48.6,13.1,68,7.8,21.7,46.8,39.1,1
+Pilcomayo,Formosa,NEA,Departamento,57.3,16.4,28,9.2,25.8,56.8,54.8,1
+Posadas,Misiones,NEA,Aglomerado/Depto,47.3,12.4,112,7.8,22.5,46.2,36.2,1
+Oberá,Misiones,NEA,Departamento,51.8,13.8,45,8.2,23.0,49.2,43.3,1
+Iguazú,Misiones,NEA,Departamento,49.5,13.0,40,8.2,22.5,48.3,42.6,1
+Corrientes Capital,Corrientes,NEA,Aglomerado/Depto,46.4,12.0,98,8.0,22.9,45.0,36.8,0
+Goya,Corrientes,NEA,Departamento,52.3,13.7,34,8.6,23.9,51.2,45.3,1
+Paso de los Libres,Corrientes,NEA,Departamento,48.5,12.7,22,7.9,21.8,48.3,42.9,1
+La Matanza,Buenos Aires,GBA,Partido/Depto,48.9,11.4,198,7.2,21.2,44.4,22.2,1
+Moreno,Buenos Aires,GBA,Partido/Depto,51.6,12.5,121,7.4,21.3,46.3,24.3,1
+Florencio Varela,Buenos Aires,GBA,Partido/Depto,50.7,12.1,109,7.2,20.8,46.0,24.4,1
+Merlo,Buenos Aires,GBA,Partido/Depto,49.6,11.8,115,7.2,20.1,42.4,21.1,1
+Quilmes,Buenos Aires,GBA,Partido/Depto,44.2,9.7,95,6.5,19.2,40.5,18.1,0
+Lomas de Zamora,Buenos Aires,GBA,Partido/Depto,45.7,10.0,102,6.5,19.5,41.2,19.9,0
+General San Martín,Buenos Aires,GBA,Partido/Depto,39.3,8.0,56,5.7,16.6,34.5,14.6,0
+Almirante Brown,Buenos Aires,GBA,Partido/Depto,47.1,10.3,88,7.0,19.5,42.5,20.2,1
+Esteban Echeverría,Buenos Aires,GBA,Partido/Depto,47.0,10.9,74,6.9,20.2,42.6,20.4,1
+Tigre,Buenos Aires,GBA,Partido/Depto,38.0,7.5,64,5.8,16.5,33.9,16.1,0
+Rosario,Santa Fe,Pampeana,Aglomerado/Depto,38.9,6.8,118,6.4,18.8,35.2,18.8,0
+La Capital (Santa Fe),Santa Fe,Pampeana,Departamento,41.1,7.3,72,6.5,19.4,37.9,21.9,0
+Córdoba Capital,Córdoba,Pampeana,Aglomerado/Depto,34.9,5.9,104,5.2,15.6,31.8,15.8,0
+Río Cuarto,Córdoba,Pampeana,Departamento,33.0,5.0,31,5.2,15.4,29.5,20.3,0
+General Pueyrredón,Buenos Aires,Pampeana,Partido/Depto,36.7,6.5,82,6.0,17.1,33.1,16.8,0
+Bahía Blanca,Buenos Aires,Pampeana,Partido/Depto,32.9,4.5,36,5.0,14.7,28.3,15.5,0
+La Plata,Buenos Aires,Pampeana,Partido/Depto,39.2,7.3,155,6.2,17.6,34.4,16.1,1
+Concordia,Entre Ríos,Pampeana,Aglomerado/Depto,60.2,10.3,64,7.6,21.3,51.3,32.9,1
+Paraná,Entre Ríos,Pampeana,Departamento,36.2,6.1,42,5.6,16.6,33.2,24.6,0
+Santa Rosa,La Pampa,Pampeana,Departamento,29.2,4.1,16,4.2,13.5,25.5,18.7,0
+Gran Mendoza,Mendoza,Cuyo,Aglomerado/Depto,41.2,7.4,154,5.8,17.4,37.1,21.4,0
+Guaymallén,Mendoza,Cuyo,Departamento,42.1,8.2,52,6.7,17.8,37.3,24.2,0
+Las Heras,Mendoza,Cuyo,Departamento,44.7,8.3,48,6.6,19.2,39.2,25.8,1
+San Rafael,Mendoza,Cuyo,Departamento,39.4,6.8,33,5.9,17.1,35.1,29.7,0
+Gran San Juan,San Juan,Cuyo,Aglomerado/Depto,41.4,8.1,73,6.3,18.3,36.5,25.0,0
+Rawson (San Juan),San Juan,Cuyo,Departamento,42.7,8.4,29,6.5,19.3,38.8,27.2,0
+Chimbas,San Juan,Cuyo,Departamento,44.7,8.8,31,7.1,19.6,40.2,27.1,0
+Juan Martín de Pueyrredón,San Luis,Cuyo,Departamento,36.4,5.9,26,5.0,15.3,31.1,18.0,0
+General Pedernera,San Luis,Cuyo,Departamento,34.9,5.4,18,5.0,15.0,30.7,18.7,0
+Maipú,Mendoza,Cuyo,Departamento,37.9,6.5,37,5.7,16.7,32.6,23.2,0
+Confluencia,Neuquén,Patagonia,Departamento,35.2,5.2,45,5.6,15.7,31.0,20.5,0
+Zapala,Neuquén,Patagonia,Departamento,36.9,6.5,12,6.0,17.2,34.6,32.2,0
+General Roca,Río Negro,Patagonia,Departamento,36.7,6.1,41,5.8,16.2,33.0,24.7,0
+Bariloche,Río Negro,Patagonia,Departamento,32.4,4.9,24,5.2,14.9,29.6,22.4,0
+Adolfo Alsina,Río Negro,Patagonia,Departamento,34.2,5.5,15,5.1,15.4,29.9,23.7,0
+Escalante,Chubut,Patagonia,Departamento,31.6,4.7,27,4.9,14.2,28.0,19.4,0
+Rawson (Chubut),Chubut,Patagonia,Departamento,34.7,5.9,21,5.8,16.2,31.4,23.2,0
+Güer Aike,Santa Cruz,Patagonia,Departamento,28.0,3.9,14,4.6,12.6,25.2,18.3,0
+Deseado,Santa Cruz,Patagonia,Departamento,29.9,4.6,19,4.9,14.4,27.2,21.4,0
+Ushuaia,Tierra del Fuego,Patagonia,Departamento,25.4,3.2,11,3.8,11.6,21.6,14.9,0

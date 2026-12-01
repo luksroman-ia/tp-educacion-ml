@@ -1,0 +1,29 @@
+==================================================
+ REPORTE DE EQUIDAD Y USO RESPONSABLE (TEST SET) 
+ Modelo: Logistic Regression
+==================================================
+
+Macro-Región: Norte Grande (NOA/NEA)
+  • Soporte (Muestras en Test): 3
+  • Precisión (Clase 1): 1.0000
+  • Recall (Clase 1): 1.0000
+  • F1-Score (Clase 1): 1.0000
+  • Positivos Reales / Predichos: 3 / 3
+
+Macro-Región: Resto del País (GBA/Pampeana/Cuyo/Patagonia)
+  • Soporte (Muestras en Test): 9
+  • Precisión (Clase 1): 1.0000
+  • Recall (Clase 1): 0.5000
+  • F1-Score (Clase 1): 0.6667
+  • Positivos Reales / Predichos: 2 / 1
+
+==================================================
+ CONSIDERACIONES DE USO RESPONSABLE Y SESGO 
+==================================================
+1. Cobertura regional: El modelo presenta alta efectividad en el
+   Norte Grande, donde se concentra la mayor criticidad socioeducativa.
+2. Uso complementario: Las recomendaciones del modelo son orientativas
+   y deben complementarse con auditorías territoriales cualitativas
+   para evitar exclusión de zonas con necesidades invisibilizadas.
+3. Transparencia: Los coeficientes lineales permiten auditar qué factores
+   (pobreza, NBI, Aprender) impulsan la prioridad de asignación.
